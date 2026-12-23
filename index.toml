@@ -1,8 +1,16 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/betterf3.toml"
+hash = "244d1817446a98830b1d6ca954bfd30b61bc9bc41b92c4fdeab8d7b2aa98a62d"
+
+[[files]]
 file = "config/streamsreflowing.properties"
-hash = "453dadd4d9533f81f7d5fb9b7520d08fd14c2a27734a55b968d00c97b659452c"
+hash = "4021b1e31cdc5dc6dcdee68a0e8c4eb2ab637a7063fed341166cd97de5da4f93"
+
+[[files]]
+file = "config/tectonic.json"
+hash = "3ac2e69a9b9796b42ad09097a9ffccd4d0eeb751440f19bbe19aa775f3c14e64"
 
 [[files]]
 file = "mods/appleskin.pw.toml"
@@ -17,6 +25,11 @@ metafile = true
 [[files]]
 file = "mods/badoptimizations.pw.toml"
 hash = "039e611740e4495025891315da7e89779e5aee9243591a6b06e2c02b36075abf"
+metafile = true
+
+[[files]]
+file = "mods/better-clouds.pw.toml"
+hash = "ff68a3c161324e02415d4f2b6806a3b3ebef9ea1c8fff6925ce65e6b8b9d1417"
 metafile = true
 
 [[files]]
@@ -37,6 +50,16 @@ metafile = true
 [[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "9ee624f820caf21d82e85b82e14834285db3191aa718c5eddb8df1e07f405b04"
+metafile = true
+
+[[files]]
+file = "mods/colorwheel-patcher.pw.toml"
+hash = "caab0399294fca902849b8eb653f56840bc107d5dbd0b0cbaab3d60ca4cc01f9"
+metafile = true
+
+[[files]]
+file = "mods/colorwheel.pw.toml"
+hash = "8c41ec59a14ea99db89ea187dd3b93d71007a092c446080b1b2c35bf01a1dc0a"
 metafile = true
 
 [[files]]
@@ -120,8 +143,18 @@ hash = "4601b9be31b6e131dca8a148c974d015444bcac7c82fcb66fbd8751a67933a5d"
 metafile = true
 
 [[files]]
+file = "mods/iris.pw.toml"
+hash = "db1c1e6382878b78e994dba1b9026935f8d1c5ca685c89d2437858e0a0dcab58"
+metafile = true
+
+[[files]]
 file = "mods/jei.pw.toml"
 hash = "ceae33d762a9e4d3fda14f576fec5d00f93983cbfdee6aef27fe24e009937d78"
+metafile = true
+
+[[files]]
+file = "mods/lambdynamiclights.pw.toml"
+hash = "87761c7546a40d43764d7a53253267530b3be88ddc248006e173de1311e26b03"
 metafile = true
 
 [[files]]
@@ -155,8 +188,23 @@ hash = "0fb88137b7610b0400798961bbd9af93a9ec839ad87a90e2cdb17e022ca3e27a"
 metafile = true
 
 [[files]]
+file = "mods/particle-rain.pw.toml"
+hash = "f4043906ffe41d93ed6a558d80242f1c277674b9d0435592f73084daf6841f7a"
+metafile = true
+
+[[files]]
+file = "mods/sable-cool-rain.pw.toml"
+hash = "d83497f150d4938933f135fe1b79fd34bae71b2c4e9698c41b8177537d1cef3f"
+metafile = true
+
+[[files]]
 file = "mods/sable.pw.toml"
 hash = "00838cfa74376ea3a0cf52292d541f6a03f782ed0c2391211b3275a19984566d"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "6bc897a30555022634678322b8b27e3405005767c6f30175e27520d276ec9c5d"
 metafile = true
 
 [[files]]
@@ -193,3 +241,41 @@ metafile = true
 file = "mods/zfastnoise.pw.toml"
 hash = "ef15c0a0a5afcf7b11376da33b893a87b8522bef65bdb36fa17d5d6eea810e9f"
 metafile = true
+
+[[files]]
+file = "prism/Edo's Cozy Sable.png"
+hash = "fe17bedd79368dfbce1c720de8fa9c5f39e1bd24ad1881e6a4c56805c447c904"
+
+[[files]]
+file = "prism/instance.cfg"
+hash = "51f83a49f5545d5c148fee7eb1e586c7ee774dd985ae34c938392bf9a87ba188"
+
+[[files]]
+file = "prism/minecraft/unsup.ini"
+hash = "1094b4685f0688de16846e7a73849997403325aa149bb6e49363edcd31c27e28"
+
+[[files]]
+file = "prism/mmc-pack.json"
+hash = "179bf38a6dca703890b40ae0f4f7e9391053c8e105db5d15b64c861fad8eacfc"
+
+[[files]]
+file = "prism/patches/com.unascribed.unsup.json"
+hash = "94f1cd37f7d5751c087161267dfcc2c785ae2c9fbc2cd6f60c5c5ec990ffc7ff"
+
+[[files]]
+file = "resourcepacks/ferns-fancy-inventory.pw.toml"
+hash = "941c11ff2abe78346aed7c8c67275837436fda23f7beab5b533fccb08debcc20"
+metafile = true
+
+[[files]]
+file = "shaderpacks/ComplementaryReimagined_r5.10.1.zip.txt"
+hash = "b4e7e19b8f7a8440201543920b93db344edf7b056621d73064e4fb20029ba8b1"
+
+[[files]]
+file = "shaderpacks/complementary-reimagined.pw.toml"
+hash = "49a78441f92ca290d17cbbb288c96e058f5cf34950b459eef79f92d002d7b80a"
+metafile = true
+
+[[files]]
+file = "unsup.ini"
+hash = "f731b5ac1aa0e9fa1988e4e7b1a4aa0c71f8f73e993d53ff0979318ce208f7ed"
