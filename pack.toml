@@ -1,0 +1,13 @@
+name = "Edo's Cozy Sable"
+author = "Edomite227"
+version = "0.0.1"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "1ef817f2551b3f148ba2ce48c7c010b018bb0a81398cf1d6ccb71c31da510f8e"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"
