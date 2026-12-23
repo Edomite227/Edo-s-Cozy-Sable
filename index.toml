@@ -255,7 +255,3 @@ hash = "b4e7e19b8f7a8440201543920b93db344edf7b056621d73064e4fb20029ba8b1"
 file = "shaderpacks/complementary-reimagined.pw.toml"
 hash = "49a78441f92ca290d17cbbb288c96e058f5cf34950b459eef79f92d002d7b80a"
 metafile = true
-
-[[files]]
-file = "unsup.ini"
-hash = "f731b5ac1aa0e9fa1988e4e7b1a4aa0c71f8f73e993d53ff0979318ce208f7ed"

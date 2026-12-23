@@ -21,3 +21,4 @@ flake.nix
 shell.nix
 
 **/prism
+unsup.ini
