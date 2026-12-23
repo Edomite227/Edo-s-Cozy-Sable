@@ -243,26 +243,6 @@ hash = "ef15c0a0a5afcf7b11376da33b893a87b8522bef65bdb36fa17d5d6eea810e9f"
 metafile = true
 
 [[files]]
-file = "prism/Edo's Cozy Sable.png"
-hash = "fe17bedd79368dfbce1c720de8fa9c5f39e1bd24ad1881e6a4c56805c447c904"
-
-[[files]]
-file = "prism/instance.cfg"
-hash = "51f83a49f5545d5c148fee7eb1e586c7ee774dd985ae34c938392bf9a87ba188"
-
-[[files]]
-file = "prism/minecraft/unsup.ini"
-hash = "1094b4685f0688de16846e7a73849997403325aa149bb6e49363edcd31c27e28"
-
-[[files]]
-file = "prism/mmc-pack.json"
-hash = "179bf38a6dca703890b40ae0f4f7e9391053c8e105db5d15b64c861fad8eacfc"
-
-[[files]]
-file = "prism/patches/com.unascribed.unsup.json"
-hash = "94f1cd37f7d5751c087161267dfcc2c785ae2c9fbc2cd6f60c5c5ec990ffc7ff"
-
-[[files]]
 file = "resourcepacks/ferns-fancy-inventory.pw.toml"
 hash = "941c11ff2abe78346aed7c8c67275837436fda23f7beab5b533fccb08debcc20"
 metafile = true
