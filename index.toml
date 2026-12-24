@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/betterf3.toml"
-hash = "244d1817446a98830b1d6ca954bfd30b61bc9bc41b92c4fdeab8d7b2aa98a62d"
-
-[[files]]
 file = "config/streamsreflowing.properties"
 hash = "4021b1e31cdc5dc6dcdee68a0e8c4eb2ab637a7063fed341166cd97de5da4f93"
 
@@ -30,11 +26,6 @@ metafile = true
 [[files]]
 file = "mods/better-clouds.pw.toml"
 hash = "ff68a3c161324e02415d4f2b6806a3b3ebef9ea1c8fff6925ce65e6b8b9d1417"
-metafile = true
-
-[[files]]
-file = "mods/betterf3.pw.toml"
-hash = "c9aca350959a8936b054c7164fb55d789ab1e0d38cff2af48b78f70af2bc0c6d"
 metafile = true
 
 [[files]]
@@ -104,7 +95,7 @@ metafile = true
 
 [[files]]
 file = "mods/distanthorizons.pw.toml"
-hash = "d5b9c23df79ef871a70032567db2512904251347bdf13da80fbb8b00a846a79a"
+hash = "b801b2378a31f2142d40eacb4bae5bb85164988aa26272591c658ab8539c40f5"
 metafile = true
 
 [[files]]
