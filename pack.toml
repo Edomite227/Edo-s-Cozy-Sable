@@ -1,12 +1,12 @@
 name = "Edo's Cozy Sable"
 author = "Edomite227"
-version = "0.0.6"
+version = "0.0.7"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "ea25bb22b40d6c936c70d8e9627680ae40986516787c07984d23ce20ca537819"
+hash = "28b7da0e64fec9592e64c065c325abc4666b9c831108861fabe8d4f3c989142c"
 
 [versions]
 minecraft = "1.21.1"
