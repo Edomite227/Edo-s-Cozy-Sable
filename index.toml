@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/betterf3.toml"
-hash = "244d1817446a98830b1d6ca954bfd30b61bc9bc41b92c4fdeab8d7b2aa98a62d"
+hash = "5dc022171905fb623812ae9df6f7359412554ac085ca683dfa95b5da9b2fa362"
 
 [[files]]
 file = "config/streamsreflowing.properties"
@@ -11,10 +11,6 @@ hash = "4021b1e31cdc5dc6dcdee68a0e8c4eb2ab637a7063fed341166cd97de5da4f93"
 [[files]]
 file = "config/tectonic.json"
 hash = "3ac2e69a9b9796b42ad09097a9ffccd4d0eeb751440f19bbe19aa775f3c14e64"
-
-[[files]]
-file = "gitattributes"
-hash = "f1c49afdbf5c184940b9d1b0dcb6e070c8ca915a36d6c2b7f5a4c641e1080aea"
 
 [[files]]
 file = "mods/appleskin.pw.toml"
@@ -263,7 +259,7 @@ metafile = true
 
 [[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.10.1.zip.txt"
-hash = "b4e7e19b8f7a8440201543920b93db344edf7b056621d73064e4fb20029ba8b1"
+hash = "4ac88767b4d2a7d025c81b72e362604c9bd08610cc5c90b1e60ad03509fb5f5d"
 
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"
